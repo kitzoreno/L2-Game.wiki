@@ -102,7 +102,7 @@ Aesthetics = The user can play the game without any sprites missing and the move
 
 Addressing 2 relevant implications
 
-Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. Aesthetics = I have made that all the canvas's and sprite work well together, i made when the spaceship touches the asteroid the game stops and shows the endscreen. To replay the game you must refresh the page.
+Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. Aesthetics = I have made that all the canvas's and sprite work well together, i made when the spaceship touches the asteroid the game stops and shows the endscreen. To replay the game you must press the restart button on the bottom right hand side of the page.
 
 discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome.
 
